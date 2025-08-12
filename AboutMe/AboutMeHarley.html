@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <style>
+        /* Basic Reset: Removes default margin/padding from body and makes sizing calculations simpler */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Set a nice font and background gradient for the whole page */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #ffffff;
+            background: url('bg11.jpg') no-repeat center center/cover;
+            min-height: 100vh;
+        }
+
+        /* Container for the content to center it on the page */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header styling with your name */
+        header {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Profile image styling - centered with rounded corners */
+        .profile-image {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .profile-image img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Sections styling with white background and shadow */
+        section {
+            background: rgb(0, 0, 0);
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #ffffff;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgb(255, 255, 255);
+        }
+
+        /* Styling for lists */
+        ul {
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Responsive design for smaller screens */
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+            section {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header with your name -->
+        <header>
+            <h1>Harley Dave D. Dakay</h1>
+        </header>
+       
+        
+        <!-- Profile image - replace myimage.jpg with your actual image file -->
+        <div class="profile-image">
+            <img src="harley.jpg" alt="Your profile photo - replace this with your image">
+        </div>
+
+        <!-- About Me section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                <!-- Replace this text with information about yourself -->
+                Hi! I’m Harley Dave Dakay  an outgoing, adventurous person who’s always up for trying new things.  
+                I love making people laugh, exploring creative ideas, and turning every moment into a good story.  
+                Whether it’s learning new skills, taking on challenges, or just having fun, I dive in with full energy and an open mind.
+            </p>
+        </section>
+
+        <!-- Interests section -->
+        <section id="interests">
+            <h2>My Interests</h2>
+            <ul>
+                <!-- Replace these with your actual interests -->
+                <li>Motorcycles and riding adventures</li>
+                <li>Photography</li>
+                <li>Exploring new hobbies and experiences</li>  
+                <li>Jogging/Running</li>
+                <li>Learning new things</li>
+                <li>Playing instruments (open to learning anything!)</li>
+            </ul>
+        </section>
+
+        <!-- Skills section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <!-- Replace these with your actual skills -->
+                <li>Helping classmates when needed</li>
+                <li>Basic computer skills</li>
+                <li>Speaking in front of the class</li>
+                <li>Team Collaboration</li>
+                <li>Bringing humor and energy to group projects</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>   
